@@ -1,0 +1,13 @@
+{
+  "name": "douyin-caption-api",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^13.7.0",
+    "puppeteer-extra": "^3.1.20",
+    "puppeteer-extra-plugin-stealth": "^2.10.0"
+  }
+}
